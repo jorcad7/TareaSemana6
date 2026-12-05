@@ -1,0 +1,79 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #17233c;
+  background: #e9eff8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #dce8f8, #f8faff);
+}
+
+.page {
+  display: grid;
+  min-height: 100vh;
+  padding: 24px;
+  place-items: center;
+}
+
+.card {
+  width: min(100%, 430px);
+  padding: 36px;
+  border: 1px solid #e0e7f1;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 18px 48px rgb(34 55 91 / 12%);
+}
+
+h1 { margin: 0 0 8px; font-size: 1.8rem; }
+.subtitle { margin: 0 0 26px; color: #62708a; }
+
+form { display: grid; gap: 9px; }
+label { margin-top: 8px; font-weight: 600; }
+input, select {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e3;
+  border-radius: 8px;
+  color: inherit;
+  background: white;
+  font: inherit;
+}
+
+input:focus, select:focus, button:focus-visible, a:focus-visible {
+  outline: 3px solid #98c7ff;
+  outline-offset: 2px;
+}
+
+button {
+  min-height: 48px;
+  margin-top: 14px;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+  background: #1769aa;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) { background: #105687; }
+button:disabled { cursor: not-allowed; opacity: .58; }
+.footer { margin: 22px 0 0; color: #52617a; text-align: center; }
+a { color: #135f9c; font-weight: 600; }
+.error, .field-error { color: #a32121; }
+.field-error { margin: 0; font-size: .88rem; }
+.success { color: #176b3a; }
+.optional { color: #62708a; font-weight: 400; }
+.dashboard { text-align: center; }
+
+@media (max-width: 480px) {
+  .page { padding: 16px; }
+  .card { padding: 28px 22px; }
+}
